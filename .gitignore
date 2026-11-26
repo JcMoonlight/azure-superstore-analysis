@@ -226,3 +226,7 @@ __marimo__/
 # Ignore the data set file
 
 data/*.csv
+
+# Ignore mac OS hidden file
+
+.DS_Store
