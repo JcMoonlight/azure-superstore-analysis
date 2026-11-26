@@ -54,7 +54,7 @@ Update this after every session.
 
 ---
 
-## Session 2: Azure SQL Database and loading the data
+## Session 2A: Azure SQL Database and loading the data
 
 ### What I did
 1. Created an **Azure SQL Database** using the **free offer**:
@@ -87,6 +87,25 @@ Update this after every session.
 - **SQL authentication vs Entra ID**: a username and password vs signing in with a Microsoft account (common at companies).
 - **Serverless / auto-pause**: the free database sleeps when unused, so the first connection is slow.
 - **`getpass`**: lets you type a password without showing it or storing it in code.
+
+### Session 2B wrap-up: Git housekeeping
+
+#### What I did
+1. (the learning log)
+2. (the queries folder)
+3. (ignoring .DS_Store)
+
+#### Problems and fixes
+| Problem | Cause | Fix |
+| --- | --- | --- |
+| (.DS_Store keeps showing up) | macOS creates it in folders to save Finder settings | Added .DS_Store to .gitignore and ran git rm --cached .DS_Store |
+| (empty folder not in Git) | Git only tracks files, not empty folders | It will show up once there's a file inside, like business_queries.sql |
+
+#### Concepts learned
+- **Markdown is static**: ...
+- **`&&`**: ...
+- **`git rm --cached`**: ...
+- **`chore:`**: ...
 
 ---
 
